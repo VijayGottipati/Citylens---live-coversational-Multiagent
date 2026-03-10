@@ -55,6 +55,14 @@ For calm, supportive guidance.
 - help guide the user home
 - support a less overwhelming style of interaction
 
+### Manga
+
+For creative storytelling based on surroundings.
+
+- generate a 4-part manga narrative about what the camera sees
+- create custom manga-style illustrations for each story part
+- display the story and images in a dedicated, interactive panel
+
 ## Current State
 
 There are two clients in this repo:
@@ -62,9 +70,11 @@ There are two clients in this repo:
 - `quick-live-web/`
   - the fastest working demo
   - direct browser connection to Gemini Live for camera + mic + spoken response
+  - features new Manga mode for creative visual storytelling
   - optional backend integration for location, nearby places, directions, session context, and captures
 - `mobile/`
   - React Native / Expo prototype
+  - features a simplified, single-button UI for easy access to live camera and microphone assistance
   - useful as a product prototype, but the browser client is currently the most reliable live demo path
 
 If you want to test the project quickly, use the web app.
